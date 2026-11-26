@@ -24,6 +24,14 @@ The album reflects a focus on the finished experience: clear intent, consistent 
 
 ## Executive briefing series
 
+### 04 · AI Front Desk for $30 a Month
+
+Can a small clinic run an AI front desk for $30 a month — and what should stay supervised? This episode builds the idea as a working demo, not a slide deck: appointment reminders, a lab-report explainer and a follow-up tracker, with the one line it will not cross without a human in the loop.
+
+This is a demo with synthetic data, not a production system. The prototype starts supervised and earns autonomy; the agent pattern follows [Dinc & Ardic (2026), "Clinical AI agents: a short narrative review," Frontiers in Digital Health](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1955838/full).
+
+[Watch Episode 04 on LinkedIn](https://www.linkedin.com/posts/dhiraj-raikantiwar-20501715_executiveseries-agenticai-aiinhealthcare-ugcPost-7531576690897063936-Zf_O/) · [Try the live demo](https://seva-clinic-five.vercel.app/) · [Explore the executive series](https://dhirajraikantiwar.com/#executive-series)
+
 ### 03 · Borrowed Eyes
 
 Could a parked car help warn a driver about a pedestrian hidden from view? This briefing explores a cooperative perception concept through the executive decision to invest: one controlled fleet, one blind crossing, and evidence on warning time, missed hazards, false alerts, privacy and customer willingness to pay before scaling.
