@@ -5,6 +5,7 @@ import { CreativeExperiment } from "./creative-experiment";
 import { TransformationJourney, ProductJourney } from "./cinematic-journey";
 
 const episodes = [
+  { number: "04", title: "AI Front Desk for $30 a Month", subject: "A working AI front desk for a small clinic — built, not pitched.", url: "https://www.linkedin.com/posts/dhiraj-raikantiwar-20501715_executiveseries-agenticai-aiinhealthcare-ugcPost-7531576690897063936-Zf_O/" },
   { number: "03", title: "Borrowed Eyes", subject: "Cooperative perception concept. Responsible product investment.", url: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7515157678277451776" },
   { number: "02", title: "The $0 Governance Gap", subject: "The business exposure behind AI vendor concentration.", url: "https://lnkd.in/p/gE-KvPMH" },
   { number: "01", title: "Target’s Q2 Momentum", subject: "The decisions behind market performance.", url: "https://lnkd.in/p/gJnXQcag" },
